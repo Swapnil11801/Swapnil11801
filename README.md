@@ -1,16 +1,60 @@
 # Swapnil Ray
 
-Petroleum and mining engineering graduate. I work on **geohazards** and the **environmental footprint of mining**
-using open global data, careful validation and reproducible code.
+Petroleum and mining engineering graduate. I build open, reproducible tools that use satellite and global data to study
+**landslides** and the **environmental footprint of mining**. Both projects below run in the browser, so you can try
+them without installing anything.
 
-### Projects
+---
 
-| | |
-|---|---|
-| **[SlopeWatch](https://github.com/Swapnil11801/landslide-early-warning)** · [live app](https://swapnil11801.github.io/landslide-early-warning/) · [research note](https://swapnil11801.github.io/landslide-early-warning/research.html) | Explainable landslide early warning for any point on Earth, in the browser. Gradient boosting on 1,097 landslides from 72 countries, evaluated with spatial cross-validation and bootstrap confidence intervals (ROC-AUC 0.73 vs 0.68 for the Guzzetti 2008 threshold), plus an infinite-slope factor-of-safety model with Monte Carlo reliability analysis and out-of-sample hindcasts of three recent disasters. |
-| **[GeoMine Analytics](https://github.com/Swapnil11801/geomine-analytics)** · [live demo](https://swapnil11801.github.io/geomine-analytics/) · [paper](https://github.com/Swapnil11801/geomine-analytics/blob/main/RESEARCH.md) | Vegetation change around mines from 35 years of harmonised Landsat imagery (Google Earth Engine). Each mine is compared with a surrounding control ring and with up to 20 placebo sites, so regional change is not mistaken for mining impact; most placebos show "significant" trends too, which is the main methodological finding. Case studies: Maddhapara (Bangladesh), Hambach (Germany), Bingham Canyon (USA). |
+## SlopeWatch: landslide early warning
 
-### Tools
+**The question:** how likely is a rain-triggered landslide at this place this week, and why?
 
-Python (pandas, scikit-learn, Earth Engine API, FastAPI) · JavaScript / TypeScript (React, Leaflet, MapLibre) ·
-remote sensing · slope stability and reliability analysis · non-parametric statistics
+[![SlopeWatch showing the landslide risk for Darjeeling, India](images/slopewatch.jpg)](https://swapnil11801.github.io/landslide-early-warning/)
+
+- **What it does:** click any point on Earth. SlopeWatch combines the steepness of the ground (from global elevation
+  data) with the past 40 days of rain and the 7-day forecast, gives a 0–100 risk index for each day, and shows which
+  factors pushed the risk up or down. A soil-mechanics panel computes the slope's factor of safety.
+- **How well it works:** trained on 1,097 recorded landslides from 72 countries. Tested on regions it never saw, it
+  ranks a landslide case above a non-landslide case 73% of the time (ROC-AUC 0.73), ahead of a widely used rainfall
+  threshold (0.68). It was also hindcast on three recent disasters it was never trained on: Wayanad (India, 2024),
+  Petrópolis (Brazil, 2022) and Atami (Japan, 2021).
+
+**[Try it](https://swapnil11801.github.io/landslide-early-warning/)** ·
+[research note](https://swapnil11801.github.io/landslide-early-warning/research.html) ·
+[user manual](https://github.com/Swapnil11801/landslide-early-warning/blob/main/docs/USER_MANUAL.md) ·
+[code](https://github.com/Swapnil11801/landslide-early-warning)
+
+---
+
+## GeoMine Analytics: is the mine causing it?
+
+**The question:** is the vegetation around a mine disappearing because of the mine, or because the whole region is
+changing?
+
+[![GeoMine showing vegetation loss at the Hambach mine, Germany, from 1990 to 2024](images/geomine.jpg)](https://swapnil11801.github.io/geomine-analytics/)
+
+- **What it does:** measures 35 years of vegetation change (Landsat satellites, 1990–2024) inside a mine's boundary and
+  compares it with a ring of land around the mine and with about 20 "placebo" sites nearby where there is no mine.
+- **What it found:** at all three mines studied (Hambach, Germany; Maddhapara, Bangladesh; Bingham Canyon, USA) the
+  vegetation declined more than at any placebo site. But 63% of the mine-free placebo sites also showed a
+  "statistically significant" trend, so the standard trend test used in many studies would flag change where there is
+  no mine. Comparing with placebos avoids that mistake.
+
+**[Try it](https://swapnil11801.github.io/geomine-analytics/)** ·
+[research paper](https://github.com/Swapnil11801/geomine-analytics/blob/main/RESEARCH.md) ·
+[user manual](https://github.com/Swapnil11801/geomine-analytics/blob/main/docs/USER_MANUAL.md) ·
+[code](https://github.com/Swapnil11801/geomine-analytics)
+
+---
+
+### Skills
+
+**Methods:** remote sensing (Landsat, Sentinel-2, Sentinel-5P, Dynamic World) · machine learning with spatial cross-validation ·
+slope stability and reliability analysis · non-parametric trend statistics · reproducible pipelines with automated tests
+
+**Tools:** Python (pandas, scikit-learn, Google Earth Engine, FastAPI) · JavaScript and TypeScript (React, Leaflet,
+MapLibre) · Git and GitHub Actions
+
+Both projects are independent and open source. Every number in them is regenerated by the code, and each write-up
+states its limitations.
