@@ -68,10 +68,31 @@ show where the safer brown sand lies?
 
 ---
 
+## ClayShield: does clay protect safer wells from arsenic?
+
+**The question:** in Matlab, the deeper brown sand is usually safer than the shallow grey sand. Does the clay between them
+keep the arsenic out, and what happens as people pump more?
+
+[![ClayShield showing one simulated underground around a drill hole in Matlab, Bangladesh](images/clayshield.jpg)](https://swapnil11801.github.io/clayshield/)
+
+- **What it does:** simulates 3,000 undergrounds that match five drill holes, keeps the 1,173 that fit the local water
+  budget, and runs groundwater through each one.
+- **What it found:** the clay beds do not line up between drill holes. With gaps in the clay, shallow water reaches a
+  hand-pump well within 50 years in 67% of cases, against 11% if the clay were unbroken. The sand holds arsenic back, so
+  the arsenic limit is passed in only 2%. Irrigation pumping from the same sand would raise the 100-year chance from 7% to 32%.
+  This is a model, not a safety check for a real well.
+
+**[Try it](https://swapnil11801.github.io/clayshield/)** ·
+[research note](https://github.com/Swapnil11801/clayshield/blob/main/RESEARCH.md) ·
+[user manual](https://github.com/Swapnil11801/clayshield/blob/main/docs/USER_MANUAL.md) ·
+[code](https://github.com/Swapnil11801/clayshield)
+
+---
+
 ### Skills
 
 **Methods:** remote sensing (Landsat, Sentinel-2, Sentinel-5P, Dynamic World) · machine learning with spatial cross-validation ·
-slope stability and reliability analysis · Bayesian inversion of geophysical data · non-parametric trend statistics · reproducible pipelines with automated tests
+slope stability and reliability analysis · Bayesian inversion of geophysical data · groundwater flow modelling · non-parametric trend statistics · reproducible pipelines with automated tests
 
 **Tools:** Python (pandas, scikit-learn, Google Earth Engine, FastAPI) · JavaScript and TypeScript (React, Leaflet,
 MapLibre) · Git and GitHub Actions
