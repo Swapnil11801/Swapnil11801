@@ -15,7 +15,7 @@ them without installing anything.
 - **What it does:** click any point on Earth. SlopeWatch combines the steepness of the ground (from global elevation
   data) with the past 40 days of rain and the 7-day forecast, gives a 0–100 risk index for each day, and shows which
   factors pushed the risk up or down. A soil-mechanics panel computes the slope's factor of safety.
-- **How well it works:** trained on 1,097 recorded landslides from 72 countries. Tested on regions it never saw, it
+- **How well it works:** trained on 1,085 recorded landslides from 72 countries. Tested on regions it never saw, it
   ranks a landslide case above a non-landslide case 73% of the time (ROC-AUC 0.73), ahead of a widely used rainfall
   threshold (0.68). It was also hindcast on three recent disasters it was never trained on: Wayanad (India, 2024),
   Petrópolis (Brazil, 2022) and Atami (Japan, 2021).
